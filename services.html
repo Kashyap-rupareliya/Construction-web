@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        .br {
+            border-radius: 200px;
+        }
+
+        body {
+            background: linear-gradient(to right, rgb(223, 185, 233), rgb(238, 185, 220), rgb(236, 216, 184), rgb(182, 238, 238), rgb(235, 213, 182));
+        }
+
+        .service-title {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand">
+                <img src="img/logo.webp" style="width: 150px; margin-right: 30px;" alt="Company Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="project.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact_us.html">Contact Us</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#loginModal">Log In</button>
+                    <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#signupModal">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" style="margin-top: 70px;">
+        <div class="row">
+            <div class="col">
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search Place" />
+                    <button class="btn btn-primary" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="row service-title">
+            <div class="col text-center">
+                <h1>Our Services</h1>
+            </div>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-md-4">
+                <img src="img/download (3).jpeg" height="150px" width="150px" class="br">
+                <h3>Home Construction</h3>
+            </div>
+            <div class="col-md-4">
+                <img src="img/renovation.jpeg" height="150px" width="150px" class="br">
+                <h3>Home Renovation</h3>
+            </div>
+            <div class="col-md-4">
+                <img src="img/building.jpeg" height="150px" width="150px" class="br">
+                <h3>Building Construction</h3>
+            </div>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-md-4">
+                <img src="img/home.jpeg" height="150px" width="150px" class="br">
+                <h3>Building Renovation</h3>
+            </div>
+            <div class="col-md-4">
+                <img src="img/th.jpeg" height="150px" width="150px" class="br">
+                <h3>Other Construction</h3>
+            </div>
+            <div class="col-md-4">
+                <img src="img/other.jpeg" height="150px" width="150px" class="br">
+                <h3>Other Renovation</h3>
+            </div>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-md-4 ">
+                <img src="img/archi.jpeg" height="150px" width="150px" class="br">
+                <h3>Architecture Design</h3>
+            </div>
+            <div class="col-md-4">
+                <img src="img/inteior.jpeg" height="150px" width="150px" class="br">
+                <h3>Interior Design</h3>
+            </div>
+            <div class="col-md-4">
+                <img src="img/maintenance.jpeg" height="150px" width="150px" class="br">
+                <h3>Maintenance</h3>
+            </div>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-md-4">
+                <img src="img/contract.jpeg" height="150px" width="150px" class="br">
+                <h3>Construction Consultant</h3>
+            </div>
+            <div class="col-md-4">
+                <img src="img/matreial.jpeg" height="150px" width="150px" class="br">
+                <h3>Material Supply</h3>
+            </div>
+            <div class="col-md-4">
+                <img src="img/other.jpeg" height="150px" width="150px" class="br">
+                <h3>Other Services</h3>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-light py-5 mt-5">
+        <div class="container text-dark">
+            <h4 class="text-uppercase text-center"><u>LODHA</u></h4>
+            <div class="row">
+                <div class="col-6 text-dark">
+                    <p>Copyright © 2024 LODHA</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
